@@ -1,0 +1,26 @@
+.createLoadout_grid > * {
+  width: 100px;
+  height: 100px;
+  background: var(--img-bg);
+  display: grid;
+  place-items: center;
+  margin: 10px;
+}
+.popup {
+  display: flex;
+  flex-wrap: wrap;
+  height: 80%;
+  aspect-ratio: 1/1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.popup.closed {
+  visibility: none;
+  pointer-events: none;
+}
+.popup.open {
+  visibility: visible;
+  pointer-events: unset;
+}

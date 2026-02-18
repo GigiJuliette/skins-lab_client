@@ -1,8 +1,12 @@
 @import url("https://unpkg.com/normalize.css");
-
+:root {
+  --img-bg: #1e2938;
+  --body-bg: #111827;
+  --text-color: #ededed;
+}
 body::before {
-  --size: 70px;
-  --line: color-mix(in hsl, canvasText, transparent 70%);
+  --size: 50px;
+  --line: color-mix(in hsl, var(--img-bg), transparent 40%);
   content: "";
   height: 100vh;
   width: 100vw;
@@ -17,4 +21,15 @@ body::before {
   transform-style: flat;
   pointer-events: none;
   z-index: -1;
+}
+body {
+  background-color: var(--body-bg);
+}
+* {
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", serif;
+  transition: 0.3s ease;
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
 }

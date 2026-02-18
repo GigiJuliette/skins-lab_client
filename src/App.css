@@ -1,1 +1,45 @@
+/* form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 3rem;
+  gap: 3rem;
+}
 
+button[type="submit"] {
+  --bg: #fff;
+  --grey: #b3b3b3;
+  --mid: color-mix(in lch, var(--bg), var(--grey) 25%);
+  --light: color-mix(in lch, var(--bg), var(--grey) 10%);
+  padding: 0.4rem 0.7rem;
+  border-radius: 2.7rem;
+  background:
+    radial-gradient(circle, var(--light) 0%, var(--light) 100%) padding-box,
+    linear-gradient(to top, var(--bg) 0%, transparent) border-box,
+    linear-gradient(
+        90deg,
+        var(--grey),
+        var(--mid),
+        var(--light),
+        var(--mid),
+        var(--grey)
+      )
+      border-box;
+  border: 2px solid transparent;
+  outline: 1px solid var(--grey);
+  box-shadow: 0 5px 5px 1px color-mix(in lch, var(--grey), transparent 50%);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+button[type="submit"]:hover svg .arrow {
+  transform: translateX(15px);
+  opacity: 0;
+}
+button svg {
+  width: 30px;
+  height: 30px;
+  fill: #484848;
+} */
